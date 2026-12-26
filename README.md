@@ -14,6 +14,3 @@ O modelo treinado está publicado no Hugging Face: [vic35get/nhtsa_complaints_cl
 4. Avaliação: teste de diferentes hiperparâmetros para otimizar o desempenho.
 5. Deploy: API para consumo do modelo, conteinerizada com Docker para portabilidade e integração com aplicações externas.
 
-## Autor
-
-Victor Ribeiro da Silva. Contato pelo [LinkedIn](https://www.linkedin.com/in/victor-ribeiro-silvaa) e pelo [Hugging Face](https://huggingface.co/vic35get).
